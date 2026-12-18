@@ -1,4 +1,4 @@
-package Pertemuan11.LMS;
+package Pertemuan11;
 public class Penarikan{
 
     public static void tarikSaldo(int saldo, int jumlah) throws Exception {

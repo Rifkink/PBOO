@@ -1,4 +1,4 @@
-package Pertemuan11.LMS;
+package Pertemuan11;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
