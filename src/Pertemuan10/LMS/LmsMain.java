@@ -1,4 +1,4 @@
-package Pertemuan11.LMS;
+package Pertemuan10.LMS;
 
 import java.util.Scanner;
 

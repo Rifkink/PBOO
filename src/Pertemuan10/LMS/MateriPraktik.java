@@ -1,4 +1,4 @@
-package Pertemuan11.LMS;
+package Pertemuan10.LMS;
 
 // Subclass dari Materi
 public class MateriPraktik extends Materi {
